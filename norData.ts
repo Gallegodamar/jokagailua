@@ -13,7 +13,7 @@ export const NOR_DATA = {
     "ni": "nintzateke", "hi": "hintzateke", "hura": "litzateke", "gu": "ginateke", "zu": "zinateke", "zuek": "zinatekete", "haiek": "lirateke"
   },
   "hipotetikoa_iragana": {
-    "ni": "nintzatekeen", "hi": "hintzatekeen", "hura": "zatekeen", "gu": "ginatekeen", "zu": "zinatekeen", "zuek": "zinateketeen", "haiek": "ziratekeen"
+    "ni": "nintzatekeen", "hi": "hintzatekeen", "hura": "zatekeen", "gu": "ginatekeen", "zu": "zinatekeen", "zuek": "zinateketen", "haiek": "ziratekeen"
   },
   "ahalera_oraina": {
     "ni": "naiteke", "hi": "haiteke", "hura": "daiteke", "gu": "gaitezke", "zu": "zaitezke", "zuek": "zaitezkete", "haiek": "daitezke"

@@ -12,7 +12,7 @@ export const NOR_NORI_DATA = {
   "iragana": {
     "ni": { "hari": "nintzaion", "zuri": "nintzaizun", "zuei": "nintzaizuen", "haiei": "nintzaien" },
     "hi": { "hari": "hintzaion", "guri": "hintzaigun" },
-    "hura": { "niri": "zitzaitan", "hiri": "zitzaiat/nan", "hari": "zitzaion", "guri": "zitzaigun", "zuri": "zitzaizun", "zuei": "zitzaizuen", "haiei": "zitzaien" },
+    "hura": { "niri": "zitzaidan", "hiri": "zitzaiat/nan", "hari": "zitzaion", "guri": "zitzaigun", "zuri": "zitzaizun", "zuei": "zitzaizuen", "haiei": "zitzaien" },
     "gu": { "hari": "gintzaizkion", "zuri": "gintzaizkizun", "zuei": "gintzaizkizuen", "haiei": "gintzaizkien" },
     "zu": { "niri": "zintzaizkidan", "hari": "zintzaizkion", "guri": "zintzaizkigun", "haiei": "zintzaizkien" },
     "zuek": { "niri": "zintzaizkidaten", "hari": "zintzaizkioten", "guri": "zintzaizkiguten", "haiei": "zintzaizkieten" },

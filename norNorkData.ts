@@ -12,10 +12,10 @@ export const NOR_NORK_DATA = {
     "plurala": { "nik": "ditut", "hik": "dituk/n", "hark": "ditu", "guk": "ditugu", "zuk": "dituzu", "zuek": "dituzue", "haiek": "dituzte" }
   },
   "iragana": {
-    "ni": { "hik": "ninduan/nan", "hark": "ninduen", "zuk": "ninduzun", "zuek": "ninduzuten", "haiek": "ninduten" },
+    "ni": { "hik": "ninduan/nan", "hark": "ninduen", "zuk": "ninduzun", "zuek": "ninduzuen", "haiek": "ninduten" },
     "hi": { "nik": "hindudan", "hark": "hinduen", "guk": "hindugun", "haiek": "hinduten" },
     "hura": { "nik": "nuen", "hik": "huen", "hark": "zuen", "guk": "genuen", "zuk": "zenuen", "zuek": "zenuten", "haiek": "zuten" },
-    "gu": { "hik": "gintuan/nan", "hark": "gintuen", "zuk": "gintuzun", "zuek": "gintuzuten", "haiek": "gintuzten" },
+    "gu": { "hik": "gintuan/nan", "hark": "gintuen", "zuk": "gintuzun", "zuek": "gintuzuen", "haiek": "gintuzten" },
     "zu": { "nik": "zintudan", "hark": "zintuen", "guk": "zintugun", "haiek": "zintuzten" },
     "zuek": { "nik": "zintuztedan", "hark": "zintuzten", "guk": "zintuztegun", "haiek": "zintuzteten" },
     "haiek": { "nik": "nituen", "hik": "hituen", "hark": "zituen", "guk": "genituen", "zuk": "zenituen", "zuek": "zenituzten", "haiek": "zituzten" },
@@ -23,9 +23,9 @@ export const NOR_NORK_DATA = {
     "plurala": { "nik": "nituen", "hik": "hituen", "hark": "zituen", "guk": "genituen", "zuk": "zenituen", "zuek": "zenituzten", "haiek": "zituzten" }
   },
   "baldintza": {
-    "ni": { "hik": "baninduan/nan", "hark": "banindu", "zuk": "baninduzun", "zuek": "baninduzun", "haiek": "baninduten" },
+    "ni": { "hik": "baninduan/nan", "hark": "banindu", "zuk": "baninduzu", "zuek": "baninduzue", "haiek": "banindute" },
     "hi": { "nik": "bahindut", "hark": "bahindu", "guk": "bahindugu", "haiek": "bahindute" },
-    "gu": { "hik": "bagintuan/nan", "hark": "bagintu", "zuk": "bagintuzun", "zuek": "bagintuzue", "haiek": "bagintuzten" },
+    "gu": { "hik": "bagintuan/nan", "hark": "bagintu", "zuk": "bagintuzu", "zuek": "bagintuzue", "haiek": "bagintuzte" },
     "zu": { "nik": "bazintut", "hark": "bazintu", "guk": "bazintugu", "haiek": "bazintuzte" },
     "zuek": { "nik": "bazintuztet", "hark": "bazintuzte", "guk": "bazintuztegu", "haiek": "bazintuztete" },
     "hura": { "nik": "banu", "hik": "bahu", "hark": "balu", "guk": "bagenu", "zuk": "bazenu", "zuek": "bazenute", "haiek": "balute" },
@@ -34,6 +34,13 @@ export const NOR_NORK_DATA = {
     "plurala": { "nik": "banitu", "hik": "bahitu", "hark": "balitu", "guk": "bagenitu", "zuk": "bazenitu", "zuek": "bazenituzte", "haiek": "balituzte" }
   },
   "hipotetikoa_oraina": {
+    "ni": { "hik": "nindukek/n", "hark": "ninduke", "zuk": "nindukezu", "zuek": "nindukezue", "haiek": "nindukete" },
+    "hi": { "nik": "hinduket", "hark": "hinduke", "guk": "hindukegu", "haiek": "hindukete" },
+    "gu": { "hik": "gintuzkek/n", "hark": "gintuzke", "zuk": "gintuzkezu", "zuek": "gintuzkezue", "haiek": "gintuzkete" },
+    "zu": { "nik": "zintuzket", "hark": "zintuzke", "guk": "zintuzkegu", "haiek": "zintuzkete" },
+    "zuek": { "nik": "zintuzketet", "hark": "zintuzkete", "guk": "zintuzketegu", "haiek": "zintuzketete" },
+    "hura": { "nik": "nuke", "hik": "huke", "hark": "luke", "guk": "genuke", "zuk": "zenuke", "zuek": "zenukete", "haiek": "lukete" },
+    "haiek": { "nik": "nituzke", "hik": "hituzke", "hark": "lituzke", "guk": "genituzke", "zuk": "zenituzke", "zuek": "zenituzkete", "haiek": "lituzkete" },
     "singularra": { "nik": "nuke", "hik": "huke", "hark": "luke", "guk": "genuke", "zuk": "zenuke", "zuek": "zenukete", "haiek": "lukete" },
     "plurala": { "nik": "nituzke", "hik": "hituzke", "hark": "lituzke", "guk": "genituzke", "zuk": "zenituzke", "zuek": "zenituzkete", "haiek": "lituzkete" }
   },
